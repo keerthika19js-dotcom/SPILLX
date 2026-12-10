@@ -162,6 +162,20 @@ Open `http://localhost:5173`.
 
 ---
 
+## Deploy to Vercel
+
+The repository is configured as a Vercel multi-service project: a FastAPI backend and a Vite frontend share one deployment and domain. GitHub remains the source repository.
+
+1. Sign in to [Vercel](https://vercel.com/) and choose **Add New → Project**.
+2. Import `keerthika19js-dotcom/SPILLX` from GitHub and authorize access if prompted.
+3. Keep the project **Root Directory** set to the repository root and keep the detected **Services** setup.
+4. The backend is routed at `/api/*`; all other paths route to the frontend. The frontend calls `/api/...` on the same domain, so no service binding or environment variable is needed.
+5. Click **Deploy**.
+
+Future pushes to the connected branch trigger new deployments; Vercel also creates previews for other branches and pull requests.
+
+---
+
 ## 2-Minute Demo Walkthrough for Judges
 
 1. **Launch Dashboard**: Open `http://localhost:8000`.
