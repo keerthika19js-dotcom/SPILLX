@@ -7,7 +7,8 @@
       "entrypoint": "backend.main:app",
       "functions": {
         "backend/main.py": {
-          "maxDuration": 60
+          "maxDuration": 60,
+          "excludeFiles": "{frontend/**,.github/**,**/__pycache__/**,**/*.pyc,generate_samples.py,update_samples.py,test_*.py,test_sample_report.pdf,README.md}"
         }
       }
     },
